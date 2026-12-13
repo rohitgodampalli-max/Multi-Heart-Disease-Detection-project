@@ -1,0 +1,276 @@
+{
+  "condition_key": "cad",
+  "condition_name": "Coronary Artery Disease (CAD)",
+  "dataset": {
+    "name": "UCI Cleveland Heart Disease (303 records)",
+    "rows": 303,
+    "train_rows": 242,
+    "test_rows": 61,
+    "positive_cases": 139,
+    "negative_cases": 164
+  },
+  "best_model": "Support Vector Machine (SVM)",
+  "models": [
+    {
+      "model": "Decision Tree",
+      "accuracy": 0.7705,
+      "precision": 0.7188,
+      "recall": 0.8214,
+      "f1_score": 0.7667,
+      "roc_auc": 0.8728,
+      "cv_roc_auc_mean": 0.8104,
+      "cv_roc_auc_std": 0.0535
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.8852,
+      "precision": 0.8387,
+      "recall": 0.9286,
+      "f1_score": 0.8814,
+      "roc_auc": 0.9567,
+      "cv_roc_auc_mean": 0.8965,
+      "cv_roc_auc_std": 0.0257
+    },
+    {
+      "model": "Support Vector Machine (SVM)",
+      "accuracy": 0.918,
+      "precision": 0.8966,
+      "recall": 0.9286,
+      "f1_score": 0.9123,
+      "roc_auc": 0.96,
+      "cv_roc_auc_mean": 0.886,
+      "cv_roc_auc_std": 0.0176
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.8689,
+      "precision": 0.8125,
+      "recall": 0.9286,
+      "f1_score": 0.8667,
+      "roc_auc": 0.9578,
+      "cv_roc_auc_mean": 0.9069,
+      "cv_roc_auc_std": 0.0177
+    }
+  ],
+  "confusion_matrices": {
+    "Decision Tree": [
+      [
+        24,
+        9
+      ],
+      [
+        5,
+        23
+      ]
+    ],
+    "Random Forest": [
+      [
+        28,
+        5
+      ],
+      [
+        2,
+        26
+      ]
+    ],
+    "Support Vector Machine (SVM)": [
+      [
+        30,
+        3
+      ],
+      [
+        2,
+        26
+      ]
+    ],
+    "Logistic Regression": [
+      [
+        27,
+        6
+      ],
+      [
+        2,
+        26
+      ]
+    ]
+  },
+  "roc_curves": {
+    "Decision Tree": {
+      "fpr": [
+        0.0,
+        0.06061,
+        0.06061,
+        0.09091,
+        0.12121,
+        0.21212,
+        0.33333,
+        0.33333,
+        0.42424,
+        0.57576,
+        0.63636,
+        0.69697,
+        1.0
+      ],
+      "tpr": [
+        0.0,
+        0.5,
+        0.60714,
+        0.75,
+        0.78571,
+        0.82143,
+        0.82143,
+        0.89286,
+        0.89286,
+        0.92857,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "auc": 0.8728
+    },
+    "Random Forest": {
+      "fpr": [
+        0.0,
+        0.0,
+        0.0,
+        0.0303,
+        0.0303,
+        0.06061,
+        0.06061,
+        0.09091,
+        0.09091,
+        0.18182,
+        0.18182,
+        0.33333,
+        0.33333,
+        1.0
+      ],
+      "tpr": [
+        0.0,
+        0.03571,
+        0.35714,
+        0.35714,
+        0.78571,
+        0.78571,
+        0.82143,
+        0.82143,
+        0.92857,
+        0.92857,
+        0.96429,
+        0.96429,
+        1.0,
+        1.0
+      ],
+      "auc": 0.9567
+    },
+    "Support Vector Machine (SVM)": {
+      "fpr": [
+        0.0,
+        0.0,
+        0.0,
+        0.0303,
+        0.0303,
+        0.09091,
+        0.09091,
+        0.21212,
+        0.21212,
+        0.30303,
+        0.30303,
+        1.0
+      ],
+      "tpr": [
+        0.0,
+        0.03571,
+        0.28571,
+        0.28571,
+        0.89286,
+        0.89286,
+        0.92857,
+        0.92857,
+        0.96429,
+        0.96429,
+        1.0,
+        1.0
+      ],
+      "auc": 0.96
+    },
+    "Logistic Regression": {
+      "fpr": [
+        0.0,
+        0.0,
+        0.0,
+        0.0303,
+        0.0303,
+        0.18182,
+        0.18182,
+        0.30303,
+        0.30303,
+        1.0
+      ],
+      "tpr": [
+        0.0,
+        0.03571,
+        0.28571,
+        0.28571,
+        0.89286,
+        0.89286,
+        0.96429,
+        0.96429,
+        1.0,
+        1.0
+      ],
+      "auc": 0.9578
+    }
+  },
+  "baseline_profile": {
+    "age": 56.0,
+    "trestbps": 130.0,
+    "chol": 244.5,
+    "thalach": 153.5,
+    "oldpeak": 0.8,
+    "ca": 0.0,
+    "sex": 1.0,
+    "fbs": 0.0,
+    "exang": 0.0,
+    "cp": 4.0,
+    "restecg": 0.0,
+    "slope": 1.0,
+    "thal": 3.0
+  },
+  "severity_staging": {
+    "train_rows": 111,
+    "test_rows": 28,
+    "total_positive_rows": 139,
+    "best_model": "Logistic Regression",
+    "models": [
+      {
+        "model": "Decision Tree",
+        "accuracy": 0.2857,
+        "macro_f1": 0.2715,
+        "cv_macro_f1_mean": 0.3147,
+        "cv_macro_f1_std": 0.0397
+      },
+      {
+        "model": "Random Forest",
+        "accuracy": 0.5357,
+        "macro_f1": 0.4251,
+        "cv_macro_f1_mean": 0.3537,
+        "cv_macro_f1_std": 0.0498
+      },
+      {
+        "model": "Support Vector Machine (SVM)",
+        "accuracy": 0.6429,
+        "macro_f1": 0.5529,
+        "cv_macro_f1_mean": 0.3369,
+        "cv_macro_f1_std": 0.1153
+      },
+      {
+        "model": "Logistic Regression",
+        "accuracy": 0.4643,
+        "macro_f1": 0.3847,
+        "cv_macro_f1_mean": 0.3541,
+        "cv_macro_f1_std": 0.0866
+      }
+    ]
+  }
+}
